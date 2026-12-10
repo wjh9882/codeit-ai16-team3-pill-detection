@@ -1,0 +1,282 @@
+[
+ {
+  "yolo_idx": 0,
+  "category_id": 1900,
+  "name": "보령부스파정 5mg"
+ },
+ {
+  "yolo_idx": 1,
+  "category_id": 2483,
+  "name": "뮤테란캡슐 100mg"
+ },
+ {
+  "yolo_idx": 2,
+  "category_id": 3351,
+  "name": "일양하이트린정 2mg"
+ },
+ {
+  "yolo_idx": 3,
+  "category_id": 3483,
+  "name": "기넥신에프정(은행엽엑스)(수출용)"
+ },
+ {
+  "yolo_idx": 4,
+  "category_id": 3544,
+  "name": "무코스타정(레바미피드)(비매품)"
+ },
+ {
+  "yolo_idx": 5,
+  "category_id": 3743,
+  "name": "알드린정"
+ },
+ {
+  "yolo_idx": 6,
+  "category_id": 3832,
+  "name": "뉴로메드정(옥시라세탐)"
+ },
+ {
+  "yolo_idx": 7,
+  "category_id": 4543,
+  "name": "에어탈정(아세클로페낙)"
+ },
+ {
+  "yolo_idx": 8,
+  "category_id": 12081,
+  "name": "리렉스펜정 300mg/PTP"
+ },
+ {
+  "yolo_idx": 9,
+  "category_id": 12247,
+  "name": "아빌리파이정 10mg"
+ },
+ {
+  "yolo_idx": 10,
+  "category_id": 12778,
+  "name": "다보타민큐정 10mg/병"
+ },
+ {
+  "yolo_idx": 11,
+  "category_id": 13395,
+  "name": "써스펜8시간이알서방정 650mg"
+ },
+ {
+  "yolo_idx": 12,
+  "category_id": 13900,
+  "name": "에빅사정(메만틴염산염)(비매품)"
+ },
+ {
+  "yolo_idx": 13,
+  "category_id": 16232,
+  "name": "리피토정 20mg"
+ },
+ {
+  "yolo_idx": 14,
+  "category_id": 16262,
+  "name": "크레스토정 20mg"
+ },
+ {
+  "yolo_idx": 15,
+  "category_id": 16548,
+  "name": "가바토파정 100mg"
+ },
+ {
+  "yolo_idx": 16,
+  "category_id": 16551,
+  "name": "동아가바펜틴정 800mg"
+ },
+ {
+  "yolo_idx": 17,
+  "category_id": 16688,
+  "name": "오마코연질캡슐(오메가-3-산에틸에스테르90)"
+ },
+ {
+  "yolo_idx": 18,
+  "category_id": 18147,
+  "name": "리리카캡슐 150mg"
+ },
+ {
+  "yolo_idx": 19,
+  "category_id": 18357,
+  "name": "종근당글리아티린연질캡슐(콜린알포세레이트)"
+ },
+ {
+  "yolo_idx": 20,
+  "category_id": 19232,
+  "name": "콜리네이트연질캡슐 400mg"
+ },
+ {
+  "yolo_idx": 21,
+  "category_id": 19552,
+  "name": "트루비타정 60mg/병"
+ },
+ {
+  "yolo_idx": 22,
+  "category_id": 19607,
+  "name": "스토가정 10mg"
+ },
+ {
+  "yolo_idx": 23,
+  "category_id": 19861,
+  "name": "노바스크정 5mg"
+ },
+ {
+  "yolo_idx": 24,
+  "category_id": 20014,
+  "name": "마도파정"
+ },
+ {
+  "yolo_idx": 25,
+  "category_id": 20238,
+  "name": "플라빅스정 75mg"
+ },
+ {
+  "yolo_idx": 26,
+  "category_id": 20877,
+  "name": "엑스포지정 5/160mg"
+ },
+ {
+  "yolo_idx": 27,
+  "category_id": 21325,
+  "name": "아토르바정 10mg"
+ },
+ {
+  "yolo_idx": 28,
+  "category_id": 21771,
+  "name": "라비에트정 20mg"
+ },
+ {
+  "yolo_idx": 29,
+  "category_id": 22074,
+  "name": "리피로우정 20mg"
+ },
+ {
+  "yolo_idx": 30,
+  "category_id": 22347,
+  "name": "자누비아정 50mg"
+ },
+ {
+  "yolo_idx": 31,
+  "category_id": 22362,
+  "name": "맥시부펜이알정 300mg"
+ },
+ {
+  "yolo_idx": 32,
+  "category_id": 24850,
+  "name": "놀텍정 10mg"
+ },
+ {
+  "yolo_idx": 33,
+  "category_id": 25367,
+  "name": "자누메트정 50/850mg"
+ },
+ {
+  "yolo_idx": 34,
+  "category_id": 25438,
+  "name": "큐시드정 31.5mg/PTP"
+ },
+ {
+  "yolo_idx": 35,
+  "category_id": 25469,
+  "name": "아모잘탄정 5/100mg"
+ },
+ {
+  "yolo_idx": 36,
+  "category_id": 27733,
+  "name": "트윈스타정 40/5mg"
+ },
+ {
+  "yolo_idx": 37,
+  "category_id": 27777,
+  "name": "카나브정 60mg"
+ },
+ {
+  "yolo_idx": 38,
+  "category_id": 27926,
+  "name": "울트라셋이알서방정"
+ },
+ {
+  "yolo_idx": 39,
+  "category_id": 27993,
+  "name": "졸로푸트정 100mg"
+ },
+ {
+  "yolo_idx": 40,
+  "category_id": 28763,
+  "name": "트라젠타정(리나글립틴)"
+ },
+ {
+  "yolo_idx": 41,
+  "category_id": 29345,
+  "name": "비모보정 500/20mg"
+ },
+ {
+  "yolo_idx": 42,
+  "category_id": 29451,
+  "name": "레일라정"
+ },
+ {
+  "yolo_idx": 43,
+  "category_id": 29667,
+  "name": "리바로정 4mg"
+ },
+ {
+  "yolo_idx": 44,
+  "category_id": 30308,
+  "name": "트라젠타듀오정 2.5/850mg"
+ },
+ {
+  "yolo_idx": 45,
+  "category_id": 31863,
+  "name": "아질렉트정(라사길린메실산염)"
+ },
+ {
+  "yolo_idx": 46,
+  "category_id": 31885,
+  "name": "자누메트엑스알서방정 100/1000mg"
+ },
+ {
+  "yolo_idx": 47,
+  "category_id": 32310,
+  "name": "글리아타민연질캡슐"
+ },
+ {
+  "yolo_idx": 48,
+  "category_id": 33009,
+  "name": "신바로정"
+ },
+ {
+  "yolo_idx": 49,
+  "category_id": 33208,
+  "name": "에스원엠프정 20mg"
+ },
+ {
+  "yolo_idx": 50,
+  "category_id": 33880,
+  "name": "글리틴정(콜린알포세레이트)"
+ },
+ {
+  "yolo_idx": 51,
+  "category_id": 34597,
+  "name": "제미메트서방정 50/1000mg"
+ },
+ {
+  "yolo_idx": 52,
+  "category_id": 35206,
+  "name": "아토젯정 10/40mg"
+ },
+ {
+  "yolo_idx": 53,
+  "category_id": 36637,
+  "name": "로수젯정10/5밀리그램"
+ },
+ {
+  "yolo_idx": 54,
+  "category_id": 38162,
+  "name": "로수바미브정 10/20mg"
+ },
+ {
+  "yolo_idx": 55,
+  "category_id": 41768,
+  "name": "카발린캡슐 25mg"
+ }
+]

@@ -1,0 +1,22 @@
+# ==========================================================
+# 팀 공통 패키지 목록
+#   설치: pip install -r requirements.txt
+#   Colab / Kaggle 에는 대부분 이미 설치돼 있어요.
+# ==========================================================
+
+# --- YOLO 기준 노트북 (00_baseline.ipynb) ---
+ultralytics==8.4.229    # 2026-12-07 Colab(T4)에서 베이스라인 성공한 버전
+numpy
+pandas
+pyyaml
+pillow
+matplotlib
+
+# --- 수업 Faster R-CNN 비교 실험용 ---
+torchmetrics            # mAP 계산 (MeanAveragePrecision)
+pycocotools             # torchmetrics 의 mAP 계산에 필요
+albumentations          # 박스도 같이 변환되는 데이터 증강
+
+# torch / torchvision 은 일부러 고정하지 않아요.
+# Colab·Kaggle 에는 맞는 버전이 이미 깔려 있고, 컴퓨터마다 GPU(CUDA) 종류가 달라서
+# 각자 환경에 맞는 버전을 써야 해요. (Windows + NVIDIA GPU 는 https://pytorch.org 에서 명령어 확인)
