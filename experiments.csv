@@ -1,3 +1,4 @@
 exp_id,date,owner,notebook,model,imgsz,epochs,changes,val_mAP50,val_mAP50_95,val_mAP75_95,kaggle_public,notes
 exp_의찬_mps_yolo11s_640,2026-12-07,의찬,exp_의찬_mps_test.ipynb,yolo11s.pt,640,50,"baseline 동일 설정, mps 에서 실행 (속도·점수 비교)",0.9986,0.978,0.9574,,mps | Apple arm GPU (MPS) | 학습 9.4분
 exp_의찬_v2_mps_yolo11s_640,2026-12-10,의찬,exp_의찬_v2_mps.ipynb,yolo11s.pt,640,50,v2 baseline 재현 (mps),0.9985,0.9949,0.9912,,v2(train 1592장) | mps | Apple arm GPU (MPS) | 학습 60.5분
+baseline_yolo11m_aihub4_640,2026-12-12,승우,notebooks/exp_seungwoo_v4_yolo11m.ipynb,yolo11m.pt,640,50,AI Hub v4를 공통 학습셋에 추가,0.9985,0.9979,0.9973,0.74287,"학습 8012장, 56종, 2527분 15초"
