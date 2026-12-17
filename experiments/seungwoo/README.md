@@ -10,6 +10,23 @@
 | 56종 모델의 학습 조건과 검증 결과 | [v4 + YOLO11m](../seungwoo-v4-yolo11m/README.md) · [학습 노트북](../../notebooks/exp_seungwoo_v4_yolo11m.ipynb) |
 | 신규 40종의 신뢰도와 미검출 | [분석 노트북](../../notebooks/exp_seungwoo_nomask96.ipynb) · [클래스별 집계](val2_counts.csv) |
 | 라벨 수정과 잔여 오류의 영향 | [수정 전후 및 오류 사진 2장 제외 결과](val2_label_comparison.csv) · [팀 수정 기록](https://github.com/wjh9882/codeit-ai16-team3-pill-detection/blob/57ff12a17100eb348d5f3700adccb3e5d07806e8/experiments/euichan-val2/val2_fix_log.csv) |
+| Mac 640 모델의 공용 val2 재현 | [재채점 환경과 전체 지표](val2_mac_640.json) |
+
+## 공용 val2에서 Mac 640 모델 재현
+
+팀의 오류 분석에 사용한 YOLO11s 가중치로 공용 val2 785장을 Windows 환경에서 추론했다. 동일한 예측 3,890개를 원본과 수정본으로 각각 채점했다. 두 정답에서 세 지표 모두 [팀 기록](https://github.com/wjh9882/codeit-ai16-team3-pill-detection/tree/57ff12a17100eb348d5f3700adccb3e5d07806e8/experiments/euichan-val2)과 소수 넷째 자리까지 일치했다.
+
+| 공용 val2 정답 | mAP@[0.75:0.95] | AP@0.75 | AP@0.95 |
+|---|---:|---:|---:|
+| 원본 | 0.9784 | 0.9890 | 0.9420 |
+| 수정본 | 0.9888 | 0.9995 | 0.9521 |
+
+1. 팀 Drive의 `공용/val2_v4nomask/v4_nomask96_noval2_best.pt`를 사용한다. 상위 폴더에 같은 이름의 CUDA 모델이 있다. Mac 모델의 실행명은 `exp_의찬_v4_nomask96_noval2_p50_mps`이며 SHA-256은 [결과 JSON](val2_mac_640.json)의 `sha256`과 대조한다.
+2. 공용 `val2_v4nomask_th014.json`의 785장과 v4의 96종 번호표를 사용한다. 학습 설정은 640px, 배치 16, 시드 42, 50 epoch, patience 50이었다.
+3. RTX 2080 SUPER에서 PyTorch 2.7.1+cu128, Ultralytics 8.4.229로 실행했다. [predict_folder](../../src/make_submission.py)에 입력 크기 640, 추론 배치 4, 신뢰도 하한 0.001, 이미지당 최대 10개를 적용했다.
+4. [evaluate](../../src/evaluate.py)로 `val2_gt_v4nomask.json`과 `val2_gt_v4nomask_fixed.json`을 각각 채점한다. 수정본에는 94종의 정답 2,901개가 있다.
+
+정답 보정에 따라 mAP가 0.0104 올랐다. 이 검증은 공용 val2에서 저장된 모델의 성능을 확인한 것이다. 아래 신규 40종 신뢰도 분석은 별도로 학습한 모델과 로컬 분할을 사용한다.
 
 ## 56종과 96종 모델 비교
 
