@@ -1,0 +1,50 @@
+{
+  "weights": "v4_nomask96_noval2_best.pt",
+  "sha256": "99148d95cc378ec3a67dd5aaeafb185bce33556416f657c40260111bb25b443a",
+  "split_sha256": "5ffce075c84b088b752c4893829d99c0ef87ddd7132fca0f9b16e58b06a9ebe5",
+  "gt_sha256": "20950e63f550cb5a7171f4e1f16c87ec87c7c3a4248c6dc01f9a02c865c2403d",
+  "images": 785,
+  "boxes": 2901,
+  "gt_classes": 94,
+  "train": {
+    "model": "yolo11s.pt",
+    "imgsz": 640,
+    "batch": 16,
+    "seed": 42,
+    "epochs": 50,
+    "patience": 50,
+    "name": "exp_의찬_v4_nomask96_noval2_p50_mps",
+    "device": "mps"
+  },
+  "torch": "2.7.1+cu128",
+  "ultralytics": "8.4.229",
+  "gpu": "NVIDIA GeForce RTX 2080 SUPER",
+  "conf_threshold": 0.001,
+  "max_per_image": 10,
+  "batch": 4,
+  "half": false,
+  "results": {
+    "640": {
+      "mAP75_95": 0.9887926643646819,
+      "per_iou": {
+        "0.75": 0.9994609598631954,
+        "0.8": 0.9985990119662779,
+        "0.85": 0.9978845763419537,
+        "0.9": 0.9958898429478877,
+        "0.95": 0.9521289307040949
+      },
+      "predictions": 3890
+    }
+  },
+  "original_sha256": "e99a86d817f5fef2611d84225f0cb1209593fefbd840d5ecf7048ea12eb4abbe",
+  "original_640": {
+    "mAP75_95": 0.9784001410180406,
+    "per_iou": {
+      "0.75": 0.989006195745688,
+      "0.8": 0.9881389534996803,
+      "0.85": 0.987424517875356,
+      "0.9": 0.9854106630928826,
+      "0.95": 0.9420203748765961
+    }
+  }
+}
