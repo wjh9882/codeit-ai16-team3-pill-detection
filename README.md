@@ -166,7 +166,7 @@ pip install -r requirements.txt
 | [`notebooks/`](notebooks) | [베이스라인](notebooks/00_baseline.ipynb), 승우 실험 노트북 |
 | [`experiments/euichan-noval2/`](experiments/euichan-noval2) | 의찬: 최고 점수 모델 학습·평가·제출 노트북과 재현 안내 |
 | [`experiments/euichan-val2/`](experiments/euichan-val2) | 의찬: val2 만들기, 정답 라벨 24건 수정 |
-| [`exp_재희_v4_nomask96_lightweight.ipynb`](experiments/exp_%EC%9E%AC%ED%9D%AC_v4_nomask96_lightweight.ipynb) | 재희: 모델 경량화와 추론 속도 비교 |
+| [`experiments/jaehee/`](experiments/jaehee/) | 재희: AI Hub v4 데이터 확장·가림 해제(`nomask96`) 학습 및 모델 경량화 비교 |
 | [`experiments/yunha/`](experiments/yunha) | 윤하: 모델 비교, 오류 분석, 중복 제거 실험, 조건별 분석 |
 | [`experiments/seungwoo/`](experiments/seungwoo) | 승우: 새 알약 40종 신뢰도 분석, 최종 모델 재현 |
 | [`experiments/seungwoo-label-fixes/`](experiments/seungwoo-label-fixes) | 승우: 사진 70장 라벨 검토 |
