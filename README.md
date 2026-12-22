@@ -194,7 +194,7 @@ pip install -r requirements.txt
 
 | 윤하 | 의찬 | 재희 | 승우 |
 |---|---|---|---|
-| 준비 중 | 준비 중 | 준비 중 | 준비 중 |
+| [보기](https://app.notion.com/p/43258beb523d80dd8db2cbb84548d260) | [보기](https://app.notion.com/p/42f2607f0e1a81e7ae68cdfdc39dd456?v=42f2607f0e1a819eaef2000c27f6ad16) | [보기](https://github.com/wjh9882/code-it-project-log) | [보기](https://velog.io/@zeronyang/series/Daily-%ED%98%91%EC%97%85%EC%9D%BC%EC%A7%80) |
 
 <details>
 <summary><b>용어가 낯설다면</b></summary>
