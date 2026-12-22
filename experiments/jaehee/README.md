@@ -4,4 +4,4 @@
 
 - `exp_v4_nomask96_lightweight.ipynb`: `YOLO11s` 기반 모델 경량화(`ONNX FP16`, `OpenVINO INT8`) 추론 속도 및 용량 벤치마크 노트북
 
-- 모바일 웹 데모 (`WhatsPill`): [[GitHub 레포지토리](https://github.com)]](https://github.com/wjh9882/whatspill-app) / [[Vercel 배포 데모](https://vercel.app)](https://whatspill-app.vercel.app/?api=https://variety-xml-duty-knights.trycloudflare.com)
+- 모바일 웹 데모 (`WhatsPill`): [[GitHub 레포지토리](https://github.com)](https://github.com/wjh9882/whatspill-app) / [[Vercel 배포 데모](https://vercel.app)](https://whatspill-app.vercel.app/?api=https://variety-xml-duty-knights.trycloudflare.com)
